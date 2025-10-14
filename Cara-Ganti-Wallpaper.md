@@ -15,3 +15,15 @@ Dapatlah resolusi yang tepat, bisa kamu perbesar dengan proporsional atau biarka
 <img width="320" height="124" alt="hasil" src="https://github.com/user-attachments/assets/9511c464-0495-47d1-a802-93c7b587350c" />
 
 lalu simpan di perangkat dengan nama `/sdcard/bg.jpg` atau sesuai nama tema `/sdcard/Analog.jpg`
+
+## Perintah capture screen
+Adb
+```bash
+adb exec-out screencap -p > screenshot.png
+```
+scrcpy
+```bash
+scrcpy --capture screenshot.png
+```
+
+Atau gunakan aplikasi seperti bugjaeger atau adbappcontrol 
